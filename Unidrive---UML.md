@@ -5,12 +5,23 @@
 
 ![Diagrama de Caso de Uso Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_caso_uso_unidrive.jpg)
 
+## Diagrama de Classe
+> O diagrama de classes é uma representação da estrutura e relações das classes que servem de modelo para objetos.
+
+![Diagrama de Classe Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_classe_unidrive.jpg)
+
+## Diagrama de Funcional
+> O diagrama funcional que descreve a funcionalidade do sistema a partir do ponto de vista do usuário.
+
+![Diagrama Funcional Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_funcional_unidrive.jpg)
+
 ## Diagrama de Componentes
 > Diagrama de componentes da UML ilustra como as classes deverão se encontrar organizadas através da noção de componentes de trabalho.
 
-![Diagrama de Caso de Uso Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_componentes_unidrive.jpg)
+![Diagrama de Componentes Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_componentes_unidrive.jpg)
 
 ## Diagrama de Implantação
 > O diagrama de implementação mostra os componentes e artefatos em relação ao local em que eles são utilizados no sistema implementado.
 
-![Diagrama de Caso de Uso Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_implantacao_unidrive.jpg)
+![Diagrama de Implantação Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_implantacao_unidrive.jpg)
+
