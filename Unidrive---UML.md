@@ -26,6 +26,6 @@
 ![Diagrama de Implantação Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_implantacao_unidrive.jpg)
 
 ## Diagrama de Arquitetura
-> O diagrama de arquitetura documentam a estrutura e a arquitetura de um sistema. Isso permite uma compreensão clara de como o sistema funciona e dos aprimoramentos que podem ser realizados.
+> O diagrama de arquitetura documenta a estrutura e a arquitetura de um sistema. Isso permite uma compreensão clara de como o sistema funciona e dos aprimoramentos que podem ser realizados.
 
 ![Diagrama de Arquitetura Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_arquitetura_unidrive.jpg)
