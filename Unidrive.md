@@ -14,3 +14,12 @@ Além disso, visando a segurança do sistema, juntamente com sua integração a 
 
 No mais, para armazenamento de dados, utilizamos o banco de dados **MySQL**, e para manipulação de dados, utilizaremos o framework **Spring Data**.
 
+## links importantes:
+
+Repositório Oficial: https://github.com/weslleyrichardc/unidrive
+
+Site: https://unidrive.works/ ou https://www.unidrive.works/
+
+Swagger: https://api.unidrive.works/ ou https://api.unidrive.works/swagger-ui.html
+
+Trello: https://trello.com/b/EJuTqv3K/unidrive
