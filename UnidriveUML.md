@@ -1,0 +1,16 @@
+# Nessa página, você encontrará alguns Diagramas voltados ao UML para um maior entendimento do projeto
+
+## Diagrama de Caso de Uso
+> O diagrama de caso de uso descreve a funcionalidade proposta para um novo sistema que será projetado, é uma excelente ferramenta para o levantamento dos requisitos funcionais do sistema
+
+![Diagrama de Caso de Uso Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_caso_uso_unidrive.jpg)
+
+## Diagrama de Componentes
+> Diagrama de componentes da UML ilustra como as classes deverão se encontrar organizadas através da noção de componentes de trabalho.
+
+![Diagrama de Caso de Uso Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_componentes_unidrive.jpg)
+
+## Diagrama de Implantação
+> O diagrama de implementação mostra os componentes e artefatos em relação ao local em que eles são utilizados no sistema implementado.
+
+![Diagrama de Caso de Uso Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_implantacao_unidrive.jpg)
