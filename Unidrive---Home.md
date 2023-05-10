@@ -17,6 +17,11 @@ No mais, para armazenamento de dados, utilizamos o banco de dados **MySQL**, e p
 ## Links Importantes:
 
 Repositório Oficial: https://github.com/weslleyrichardc/unidrive
+> Repositório Front-end: https://github.com/weslleyrichardc/unidrive-laravel/tree/0aa71b4cfbe2db6cdfebbde3c6754feb5d8273d8
+
+> Repositório Back-end: https://github.com/LeoRBlume/Unidrive/tree/ce73829f5b1020ef4aed36d8194bf763219158b8
+
+> Repositório Documentação: https://github.com/elian-roventini/ModeloUML/tree/336e0bb29bca95cc86bcf320851d9051ba7d5d38
 
 Site: https://unidrive.works/ ou https://www.unidrive.works/
 
