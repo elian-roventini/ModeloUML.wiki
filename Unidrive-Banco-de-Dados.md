@@ -108,17 +108,17 @@ end;
 ### Índice 1
 > Índice criado para otimizar a busca quando for feita a chamada da funcionalidade buscar carros por um modelo. Ex.: Gol, Onix, HB20.
 
-``CREATE INDEX idx_CARRO_MODELO ON carro(modelo);
+``CREATE INDEX idx_CARRO_MODELO ON carro(modelo);``
 
 ### Índice 2
 > Índice criado para otimizar a busca quando for feita a consulta nos carros de uma marca. Ex.: KIA, Volkswagen.
 
-``CREATE INDEX idx_CARRO_MARCA ON carro(marca);
+``CREATE INDEX idx_CARRO_MARCA ON carro(marca);``
 
 ### Índice 3
 > Índice criado para otimizar a busca quando for feita a consulta nos usuários usando o e-mail.
 
-``CREATE INDEX idx_USUARIO_EMAIL ON usuario(email);
+``CREATE INDEX idx_USUARIO_EMAIL ON usuario(email);``
 
 ## Script do Banco de Dados
 > Abaixo segue script para a criação do Banco de Dados
