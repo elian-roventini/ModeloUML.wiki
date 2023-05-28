@@ -18,7 +18,7 @@
 ## Diagrama de Componentes
 > Diagrama de componentes da UML ilustra como as classes deverão se encontrar organizadas através da noção de componentes de trabalho.
 
-![Diagrama de Componentes Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_componentes_unidrive.jpg)
+![Diagrama de Componentes Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_componentes_unidrive_1.jpg)
 
 ## Diagrama de Implantação
 > O diagrama de implementação mostra os componentes e artefatos em relação ao local em que eles são utilizados no sistema implementado.
