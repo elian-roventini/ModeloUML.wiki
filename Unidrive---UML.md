@@ -23,7 +23,7 @@
 ## Diagrama de Implantação
 > O diagrama de implementação mostra os componentes e artefatos em relação ao local em que eles são utilizados no sistema implementado.
 
-![Diagrama de Implantação Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_implantacao_unidrive.jpg)
+![Diagrama de Implantação Unidrive](https://raw.githubusercontent.com/elian-roventini/ModeloUML/main/img/diagrama_de_implantacao_unidrive_1.jpg)
 
 ## Diagrama de Arquitetura
 > O diagrama de arquitetura documenta a estrutura e a arquitetura de um sistema. Isso permite uma compreensão clara de como o sistema funciona e dos aprimoramentos que podem ser realizados.
